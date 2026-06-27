@@ -1,0 +1,8 @@
+[
+  {
+    "id": "example-001",
+    "code": "EXAMPLE",
+    "title": "How to add your own course material",
+    "content": "This is a placeholder showing the format. To add real course material: create a new .json file in this data/uploads/ folder. Each entry needs an id (unique string), code (short course code like EEE401 or PROJ), title (a short description), and content (the actual text -- course outline, past questions, notes, etc, in plain text). You can paste in content from PDFs or Word docs by converting them to plain text first. Keep each entry focused on one topic or chapter rather than pasting an entire 40-page document as one block, since that helps the search find the right section. Delete this example file once you've added your real material."
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "general-001",
+    "code": "GENERAL",
+    "title": "About LAUTECH",
+    "content": "Ladoke Akintola University of Technology (LAUTECH) is a public research university located in Ogbomoso, Oyo State, Nigeria. It was established in 1990 as Oyo State University of Technology and later renamed after the politician Ladoke Akintola following the separation of Osun State from Oyo State. LAUTECH enrolls roughly 30,000 students and is organized into faculties including Engineering and Technology, Pure and Applied Sciences, Agricultural Sciences, Environmental Sciences, Management Sciences, and Health Sciences (Basic Medical Sciences, Clinical Sciences, Pharmacy, Nursing). The university has opened an additional campus in Iseyin, Oyo State, which currently hosts the College of Agricultural Sciences and Renewable Natural Resources."
+  },
+  {
+    "id": "general-002",
+    "code": "GENERAL",
+    "title": "Faculties and Engineering Departments",
+    "content": "LAUTECH's Faculty of Engineering and Technology includes departments such as Civil Engineering, Electrical/Electronics Engineering, Mechanical Engineering, Chemical Engineering, Computer Engineering, Agricultural and Environmental Engineering, Telecommunication Engineering, Food Engineering, and Metallurgical and Materials Engineering. Architecture is typically housed under a related Faculty of Environmental Sciences alongside Urban and Regional Planning, Fine and Applied Arts, and Quantity Surveying."
+  },
+  {
+    "id": "general-003",
+    "code": "PROJ",
+    "title": "Final Year Project — General Structure (Faculty of Engineering)",
+    "content": "Nigerian university engineering final year projects typically follow a five-chapter format: Chapter 1 (Introduction: background to the study, statement of the problem, aim and objectives, significance of study, scope and limitations); Chapter 2 (Literature Review: review of existing systems, theoretical framework, related works); Chapter 3 (Methodology / System Design: materials, design approach, circuit/system diagrams, algorithms, construction process); Chapter 4 (Results and Discussion: testing, results obtained, analysis, discussion of findings); Chapter 5 (Summary, Conclusion and Recommendations). References follow IEEE or APA style depending on department. Appendices typically contain code listings, datasheets, and full-size diagrams. Always confirm exact formatting and chapter requirements with your supervisor and departmental project guideline document, as these vary by department and may be updated by faculty.",
+    "note": "This is general Nigerian engineering-faculty convention, not a verified LAUTECH-specific official document. Flag to user that department-specific guidelines should be confirmed."
+  },
+  {
+    "id": "general-004",
+    "code": "PROJ",
+    "title": "Final Year Project — Non-Engineering Departments (Sciences, Management, Agriculture)",
+    "content": "Outside engineering, Nigerian undergraduate final year projects/long essays still broadly follow a five-chapter structure but the content of each chapter differs by discipline. Sciences (e.g. Chemistry, Biology, Physics): Ch.1 Introduction with hypothesis, Ch.2 Literature Review, Ch.3 Materials and Methods (lab procedures, experimental design), Ch.4 Results (often with statistical analysis), Ch.5 Discussion and Conclusion. Management/Social Sciences: Ch.1 Introduction with research questions, Ch.2 Literature Review and theoretical framework, Ch.3 Research Methodology (population, sample, instrument, e.g. questionnaires), Ch.4 Data Presentation and Analysis (often with SPSS or similar), Ch.5 Summary, Conclusion, Recommendations. Agriculture: similar to sciences, with field trial or farm-data based methodology. Confirm exact departmental requirements with your supervisor.",
+    "note": "General convention, not verified LAUTECH-specific. Always confirm with supervisor."
+  },
+  {
+    "id": "general-005",
+    "code": "STUDY",
+    "title": "Cross-department study and exam preparation approach",
+    "content": "Effective exam preparation across departments generally follows: (1) past-question pattern review -- most Nigerian university courses repeat question structures year to year even when specific numbers change; (2) active recall over re-reading -- testing yourself on a topic is more effective than rereading notes; (3) spaced repetition -- reviewing material across several shorter sessions beats one long cram session; (4) worked examples -- for calculation-heavy courses (engineering, physics, chemistry, statistics, economics), working through example problems step by step builds the pattern recognition needed for exams faster than just reading formulas."
+  }
+]
